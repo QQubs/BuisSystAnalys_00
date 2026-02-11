@@ -1,0 +1,296 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram name="Page-1" id="ybqEAg67RqKhcPGKdGJo">
+    <mxGraphModel dx="2640" dy="388" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kPvkNi__L-LEvMmcID8A-1" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="80" />
+              <mxPoint x="-280" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-63" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="80" />
+              <mxPoint x="610" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-76" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="80" />
+              <mxPoint x="1110" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-77" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="80" />
+              <mxPoint x="1760" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="0. Make breakfast" vertex="1">
+          <mxGeometry height="40" width="140" x="620" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-50" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-280" y="150" />
+              <mxPoint x="-820" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-51" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-280" y="150" />
+              <mxPoint x="-500" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-52" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="kPvkNi__L-LEvMmcID8A-37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-280" y="150" />
+              <mxPoint x="-80" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-53" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="kPvkNi__L-LEvMmcID8A-38">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-280" y="150" />
+              <mxPoint x="270" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1. Cook an egg" vertex="1">
+          <mxGeometry height="40" width="140" x="-350" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-55" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-820" y="230" />
+              <mxPoint x="-900" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-56" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-820" y="230" />
+              <mxPoint x="-740" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1 Prepare a raw egg" vertex="1">
+          <mxGeometry height="40" width="140" x="-890" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-57" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-32">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-500" y="230" />
+              <mxPoint x="-580" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-58" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-500" y="230" />
+              <mxPoint x="-420" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.2 Prepare a boil water" vertex="1">
+          <mxGeometry height="40" width="140" x="-570" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-67" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="150" />
+              <mxPoint x="950" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-68" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-69" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="150" />
+              <mxPoint x="1270" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="3. Fill the glass with juice" vertex="1">
+          <mxGeometry height="40" width="140" x="1040" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-70" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1760" y="150" />
+              <mxPoint x="1590" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-71" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1760" y="150" />
+              <mxPoint x="1910" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-72" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-48">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1760" y="150" />
+              <mxPoint x="2080" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4. Make a tea" vertex="1">
+          <mxGeometry height="40" width="140" x="1690" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="3.1 Open the packet of Juice" vertex="1">
+          <mxGeometry height="40" width="140" x="880" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="3.2 Take the glass" vertex="1">
+          <mxGeometry height="40" width="140" x="1040" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-73" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="230" />
+              <mxPoint x="1750" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-74" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-75" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1590" y="230" />
+              <mxPoint x="1430" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4.1 Prepare a heat water" vertex="1">
+          <mxGeometry height="40" width="140" x="1520" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4.2 Fill an empty glass with heated water" vertex="1">
+          <mxGeometry height="40" width="140" x="1840" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1.1 Wash" vertex="1">
+          <mxGeometry height="40" width="140" x="-970" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1.2 Heat in warm water" vertex="1">
+          <mxGeometry height="40" width="140" x="-810" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.2.1 Pour water into a pot" vertex="1">
+          <mxGeometry height="40" width="140" x="-650" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1.2 Heat in warm water" vertex="1">
+          <mxGeometry height="40" width="140" x="-490" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.3.1 Dip the egg into the boiling water" vertex="1">
+          <mxGeometry height="40" width="140" x="-310" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.3.2 Boil the egg for 10 minutes" vertex="1">
+          <mxGeometry height="40" width="140" x="-150" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.3.3 Remove the egg from hot water and dip into the cold water" vertex="1">
+          <mxGeometry height="40" width="140" x="10" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-59" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-80" y="230" />
+              <mxPoint x="-240" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-60" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-61" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="kPvkNi__L-LEvMmcID8A-36">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-80" y="230" />
+              <mxPoint x="80" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.3 Boil the egg" vertex="1">
+          <mxGeometry height="40" width="140" x="-150" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-62" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.4 Prepare the cooked egg" vertex="1">
+          <mxGeometry height="40" width="140" x="200" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.4.1 Crack and pill the shell" vertex="1">
+          <mxGeometry height="40" width="140" x="200" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-64" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-41">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="150" />
+              <mxPoint x="440" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-65" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-66" edge="1" parent="1" source="kPvkNi__L-LEvMmcID8A-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kPvkNi__L-LEvMmcID8A-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="150" />
+              <mxPoint x="780" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="2. Make buttered toast" vertex="1">
+          <mxGeometry height="40" width="140" x="540" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="2.1 Cut the bread" vertex="1">
+          <mxGeometry height="40" width="140" x="370" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="2.2 Toast the bread into a toaster" vertex="1">
+          <mxGeometry height="40" width="140" x="540" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="2.3 Put butter on the bread" vertex="1">
+          <mxGeometry height="40" width="140" x="710" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="3.3 Pour the juice into a glass" vertex="1">
+          <mxGeometry height="40" width="140" x="1200" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4.1.1 Pour water into a kettle&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="140" x="1360" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4.1.2 Turn the kettle on" vertex="1">
+          <mxGeometry height="40" width="140" x="1520" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4.1.3 Wait until kettle turns off automatically&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="140" x="1680" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="kPvkNi__L-LEvMmcID8A-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4.3 Put the teabag into the glass and wait for 5 minutes before remove it" vertex="1">
+          <mxGeometry height="40" width="140" x="2010" y="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
